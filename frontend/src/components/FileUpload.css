@@ -1,0 +1,53 @@
+/* ───── File Upload Button ───── */
+.upload-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+  backdrop-filter: blur(4px);
+}
+
+.upload-btn:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.upload-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.upload-btn input {
+  display: none;
+}
+
+/* Drop Zone Modal */
+.drop-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(79, 70, 229, 0.12);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.drop-zone {
+  background: #fff;
+  border: 3px dashed #818cf8;
+  border-radius: 20px;
+  padding: 60px 80px;
+  text-align: center;
+  color: #4f46e5;
+  font-size: 18px;
+  font-weight: 600;
+}

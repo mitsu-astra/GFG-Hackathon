@@ -1,0 +1,74 @@
+date,region,category,sub_category,product,revenue,cost,profit,quantity,customer_segment
+2024-01-05,North,Electronics,Phones,Galaxy S24,899,650,249,3,Consumer
+2024-01-10,South,Clothing,Shirts,Formal Shirt,45,20,25,10,Corporate
+2024-01-12,East,Furniture,Chairs,Office Chair,320,200,120,5,Corporate
+2024-01-18,West,Electronics,Laptops,MacBook Air,1299,1000,299,2,Consumer
+2024-01-22,North,Clothing,Shoes,Running Shoes,120,60,60,8,Consumer
+2024-02-02,South,Electronics,Phones,iPhone 15,1199,850,349,4,Consumer
+2024-02-08,East,Clothing,Shirts,Casual Shirt,35,15,20,15,Consumer
+2024-02-14,West,Furniture,Tables,Standing Desk,450,280,170,3,Corporate
+2024-02-20,North,Electronics,Tablets,iPad Pro,999,700,299,2,Consumer
+2024-02-25,South,Furniture,Chairs,Gaming Chair,280,150,130,6,Consumer
+2024-03-03,East,Electronics,Laptops,ThinkPad X1,1450,1100,350,3,Corporate
+2024-03-07,West,Clothing,Shoes,Dress Shoes,95,40,55,7,Corporate
+2024-03-15,North,Furniture,Tables,Dining Table,650,400,250,2,Consumer
+2024-03-20,South,Electronics,Phones,Pixel 8,699,480,219,5,Consumer
+2024-03-28,East,Clothing,Shirts,Polo Shirt,55,25,30,12,Consumer
+2024-04-02,West,Furniture,Chairs,Ergonomic Chair,520,320,200,4,Corporate
+2024-04-10,North,Electronics,Laptops,Dell XPS 15,1350,950,400,2,Consumer
+2024-04-15,South,Clothing,Shoes,Sneakers,85,35,50,9,Consumer
+2024-04-22,East,Electronics,Tablets,Samsung Tab,650,420,230,3,Consumer
+2024-04-28,West,Clothing,Shirts,Linen Shirt,70,30,40,6,Consumer
+2024-05-05,North,Furniture,Tables,Conference Table,890,600,290,1,Corporate
+2024-05-10,South,Electronics,Phones,OnePlus 12,799,550,249,4,Consumer
+2024-05-18,East,Furniture,Chairs,Bar Stool,150,80,70,8,Consumer
+2024-05-22,West,Electronics,Laptops,HP Spectre,1200,850,350,2,Corporate
+2024-05-30,North,Clothing,Shoes,Loafers,110,50,60,5,Consumer
+2024-06-03,South,Furniture,Tables,Coffee Table,280,160,120,4,Consumer
+2024-06-10,East,Electronics,Phones,Galaxy S24 Ultra,1299,900,399,3,Consumer
+2024-06-15,West,Clothing,Shirts,Oxford Shirt,65,28,37,8,Corporate
+2024-06-22,North,Electronics,Tablets,iPad Air,799,560,239,4,Consumer
+2024-06-28,South,Furniture,Chairs,Recliner,750,480,270,2,Consumer
+2024-07-04,East,Clothing,Shoes,Boots,140,65,75,6,Consumer
+2024-07-10,West,Electronics,Laptops,MacBook Pro,2499,1800,699,2,Consumer
+2024-07-15,North,Furniture,Tables,Study Desk,320,190,130,5,Consumer
+2024-07-20,South,Electronics,Phones,iPhone 15 Pro,1399,980,419,3,Consumer
+2024-07-25,East,Clothing,Shirts,Flannel Shirt,50,22,28,10,Consumer
+2024-08-02,West,Furniture,Chairs,Accent Chair,420,250,170,3,Consumer
+2024-08-08,North,Electronics,Laptops,Surface Pro,1100,780,320,2,Corporate
+2024-08-14,South,Clothing,Shoes,Sandals,45,18,27,12,Consumer
+2024-08-20,East,Electronics,Tablets,Kindle,150,90,60,8,Consumer
+2024-08-25,West,Furniture,Tables,Nightstand,180,100,80,6,Consumer
+2024-09-01,North,Electronics,Phones,Pixel 8 Pro,999,680,319,3,Consumer
+2024-09-08,South,Clothing,Shirts,Denim Shirt,75,32,43,7,Consumer
+2024-09-15,East,Furniture,Chairs,Folding Chair,60,30,30,15,Corporate
+2024-09-20,West,Electronics,Laptops,Asus ZenBook,950,680,270,3,Consumer
+2024-09-28,North,Clothing,Shoes,Trail Shoes,130,58,72,5,Consumer
+2024-10-03,South,Furniture,Tables,Extendable Table,780,500,280,2,Consumer
+2024-10-10,East,Electronics,Phones,Samsung Z Flip,1099,750,349,3,Consumer
+2024-10-15,West,Clothing,Shirts,Silk Shirt,120,55,65,4,Corporate
+2024-10-22,North,Electronics,Tablets,Galaxy Tab S9,850,580,270,3,Consumer
+2024-10-28,South,Furniture,Chairs,Massage Chair,1200,800,400,1,Consumer
+2024-11-04,East,Clothing,Shoes,Oxford Shoes,105,45,60,6,Corporate
+2024-11-10,West,Electronics,Laptops,Lenovo Yoga,1050,750,300,3,Consumer
+2024-11-15,North,Furniture,Tables,End Table,200,110,90,4,Consumer
+2024-11-20,South,Electronics,Phones,iPhone 16,1299,900,399,5,Consumer
+2024-11-25,East,Clothing,Shirts,Turtleneck,80,35,45,7,Consumer
+2024-12-02,West,Furniture,Chairs,Swivel Chair,350,210,140,4,Corporate
+2024-12-08,North,Electronics,Laptops,MacBook Air M3,1399,1050,349,3,Consumer
+2024-12-12,South,Clothing,Shoes,Winter Boots,160,72,88,5,Consumer
+2024-12-18,East,Electronics,Tablets,iPad Mini,599,400,199,4,Consumer
+2024-12-22,West,Furniture,Tables,Writing Desk,380,230,150,3,Consumer
+2024-12-28,North,Electronics,Phones,Galaxy S24 FE,599,400,199,6,Consumer
+2024-01-15,South,Electronics,Laptops,Chromebook,350,220,130,5,Consumer
+2024-02-12,East,Furniture,Tables,Patio Table,420,260,160,2,Consumer
+2024-03-10,West,Clothing,Shoes,Athletic Shoes,95,42,53,9,Consumer
+2024-04-05,North,Clothing,Shirts,Graphic Tee,30,12,18,20,Consumer
+2024-05-14,South,Furniture,Chairs,Dining Chair,180,100,80,6,Consumer
+2024-06-08,East,Electronics,Laptops,Acer Swift,680,480,200,3,Corporate
+2024-07-12,West,Electronics,Phones,Motorola Edge,449,300,149,4,Consumer
+2024-08-18,North,Furniture,Chairs,Rocking Chair,380,220,160,2,Consumer
+2024-09-10,South,Electronics,Tablets,Fire Tablet,100,60,40,10,Consumer
+2024-10-20,East,Clothing,Shoes,Flip Flops,25,10,15,18,Consumer
+2024-11-08,West,Furniture,Tables,TV Stand,290,170,120,3,Consumer
+2024-12-15,North,Clothing,Shirts,Wool Sweater,95,42,53,6,Consumer
